@@ -1,0 +1,378 @@
+{
+  "meta": {
+    "project": "Yojana Saathi",
+    "track": "Citizens: schemes, forms, complaints",
+    "last_checked": "2026-12-11",
+    "rule": "Every fact below was read on the official page named in source_url on 2026-12-11. Where a page did not state something (for example a documents list), it says so instead of guessing.",
+    "disclaimer": "Guidance only. Confirm at the official portal or the government office before applying.",
+    "matching": {
+      "vocabulary": [
+        "age_min",
+        "age_max",
+        "gender",
+        "area",
+        "occupation",
+        "income_max_annual",
+        "bpl",
+        "sc_st",
+        "disability",
+        "widow",
+        "no_pucca_house",
+        "no_lpg",
+        "income_tax_false"
+      ],
+      "note": "A blank answer never excludes anyone. It downgrades the scheme to \"check this\"."
+    }
+  },
+  "schemes": [
+    {
+      "id": "pmkisan",
+      "name": "PM-KISAN",
+      "full_name": "Pradhan Mantri Kisan Samman Nidhi",
+      "what_you_get": "Rs 6,000 a year per family, paid in three instalments of Rs 2,000 every four months, straight into the bank account.",
+      "who_qualifies": "Landholding farmer families with cultivable land up to 2 hectares, whose names are in the state land records as on 1 February 2019.",
+      "not_eligible_if": [
+        "Institutional landholders",
+        "A family member is a former or present holder of a constitutional post, minister, MP, MLA, MLC, mayor or district panchayat chairperson",
+        "A family member is a serving or retired government, PSU, autonomous body or local body officer or employee (multi-tasking staff, Class IV and Group D employees are exempt)",
+        "A family member is a retired pensioner drawing Rs 10,000 a month or more (same staff exemption applies)",
+        "A family member paid income tax in the last assessment year",
+        "A family member is a practising doctor, engineer, lawyer, chartered accountant or architect registered with a professional body"
+      ],
+      "documents": [
+        "Aadhaar number (Aadhaar enrolment number if none yet)",
+        "Land records showing the holding",
+        "Bank account number and IFSC"
+      ],
+      "how_to_apply": "The state or UT builds the beneficiary list from land records and notifies sanction by SMS. Beneficiary lists are displayed at the panchayat.",
+      "source_url": "https://pmkisan.gov.in/Documents/FAQPMKISAN.pdf",
+      "source_title": "PM-KISAN FAQ, pmkisan.gov.in",
+      "match": {
+        "must": {
+          "occupation": [
+            "farmer"
+          ]
+        },
+        "also_needs": [
+          "your name in the state land records",
+          "cultivable land up to 2 hectares",
+          "no exclusion: income tax payer, government job, constitutional post, practising professional"
+        ]
+      }
+    },
+    {
+      "id": "pmjay",
+      "name": "Ayushman Bharat PM-JAY",
+      "full_name": "Pradhan Mantri Jan Arogya Yojana",
+      "what_you_get": "Rs 5 lakh per family per year of cashless cover for secondary and tertiary hospital treatment at empanelled public and private hospitals. It is a family floater with no cap on family size or age, and pre-existing conditions are covered from day one.",
+      "who_qualifies": "The bottom 40 per cent of households, about 12 crore families, identified through the 2011 Socio-Economic Caste Census. Rural: families in at least one of deprivation criteria D1 to D5 and D7, plus the automatic inclusion groups. Urban: 11 occupational categories of workers. Some states use their own beneficiary lists.",
+      "rural_criteria": "Landless households earning most of their income from manual casual labour; SC/ST households; and the other deprivation criteria D1 to D5 and D7; plus destitute or living on alms, manual scavenger households, primitive tribal groups and legally released bonded labour.",
+      "urban_criteria": "11 occupational categories of workers, listed on the official page.",
+      "documents": [],
+      "how_to_apply": "Check your name on mera.pmjay.gov.in, call 14555, or ask at an empanelled hospital. A PM-JAY family card with a unique family ID is issued to beneficiary families.",
+      "source_url": "https://nha.gov.in/PM-JAY",
+      "source_title": "About PM-JAY, National Health Authority",
+      "match": {
+        "must": {
+          "bpl": true
+        },
+        "also_needs": [
+          "your household on the SECC 2011 list or your state’s own beneficiary list",
+          "check the family name on mera.pmjay.gov.in or call 14555"
+        ]
+      },
+      "documents_note": "Not listed on the page we checked. Beneficiary identification supports Aadhaar eKYC and non-Aadhaar KYC."
+    },
+    {
+      "id": "apy",
+      "name": "Atal Pension Yojana",
+      "full_name": "Atal Pension Yojana (APY)",
+      "what_you_get": "A government-guaranteed pension of Rs 1,000, 2,000, 3,000, 4,000 or 5,000 a month, whichever you chose, from age 60 for life.",
+      "who_qualifies": "Any Indian citizen aged 18 to 40 with a savings bank or post office savings account, who is not an income-tax payer on the date of application.",
+      "notes": [
+        "One APY account per person; every eligible family member can open their own.",
+        "If you become an income-tax payer after joining, the account continues; if you were one when you joined, it is closed and the pension wealth is returned.",
+        "Aadhaar is desirable but not mandatory at enrolment."
+      ],
+      "documents": [
+        "Savings bank or post office account",
+        "Mobile number for updates",
+        "Nomination details",
+        "Aadhaar (desirable, not mandatory)"
+      ],
+      "how_to_apply": "Go to the bank branch or post office where your savings account is held.",
+      "source_url": "https://www.pfrda.org.in/w/faqs/atal-pension-yojana",
+      "source_title": "Atal Pension Yojana FAQ, PFRDA",
+      "match": {
+        "must": {
+          "age_min": 18,
+          "age_max": 40,
+          "income_tax_false": true
+        },
+        "also_needs": [
+          "a savings bank or post office account"
+        ]
+      }
+    },
+    {
+      "id": "ignoaps",
+      "name": "Old age pension (IGNOAPS)",
+      "full_name": "Indira Gandhi National Old Age Pension Scheme",
+      "what_you_get": "Rs 200 a month from the Centre up to age 79, and Rs 500 a month from 80. States add their own share, so people currently receive between Rs 200 and Rs 1,000 depending on the state.",
+      "who_qualifies": "A person aged 60 or above in a household below the poverty line.",
+      "documents": [],
+      "how_to_apply": "Through the state government: the Social Welfare Department, or the Rural Development Department in Andhra Pradesh, Assam, Goa, Meghalaya and West Bengal, and other departments in a few states. Applies in rural and urban areas.",
+      "source_url": "https://nsap.nic.in/circular.do?method=faq",
+      "source_title": "National Social Assistance Programme FAQ, nsap.nic.in",
+      "match": {
+        "must": {
+          "age_min": 60,
+          "bpl": true
+        },
+        "also_needs": [
+          "name on the state BPL list"
+        ]
+      },
+      "documents_note": "Not listed on the FAQ page we checked. Beneficiaries are identified from the state BPL list."
+    },
+    {
+      "id": "ignwps",
+      "name": "Widow pension (IGNWPS)",
+      "full_name": "Indira Gandhi National Widow Pension Scheme",
+      "what_you_get": "Rs 200 a month from the Centre, and the state adds at least an equal amount, so at least Rs 400 a month.",
+      "who_qualifies": "A widow aged 40 to 59 in a household below the poverty line.",
+      "documents": [],
+      "how_to_apply": "Through the state government department that runs NSAP in your state, the same route as the old age pension.",
+      "source_url": "https://nsap.nic.in/circular.do?method=faq",
+      "source_title": "National Social Assistance Programme FAQ, nsap.nic.in",
+      "match": {
+        "must": {
+          "gender": [
+            "woman"
+          ],
+          "widow": true,
+          "age_min": 40,
+          "age_max": 59,
+          "bpl": true
+        },
+        "also_needs": [
+          "name on the state BPL list"
+        ]
+      },
+      "documents_note": "Not listed on the FAQ page we checked. Beneficiaries are identified from the state BPL list."
+    },
+    {
+      "id": "igndps",
+      "name": "Disability pension (IGNDPS)",
+      "full_name": "Indira Gandhi National Disability Pension Scheme",
+      "what_you_get": "Rs 200 a month from the Centre, and the state adds its share so that a beneficiary gets at least Rs 400 a month.",
+      "who_qualifies": "A person aged 18 to 59 with severe or multiple disabilities, in a household below the poverty line.",
+      "documents": [],
+      "how_to_apply": "Through the state government department that runs NSAP in your state.",
+      "source_url": "https://nsap.nic.in/circular.do?method=faq",
+      "source_title": "National Social Assistance Programme FAQ, nsap.nic.in",
+      "match": {
+        "must": {
+          "disability": true,
+          "age_min": 18,
+          "age_max": 59,
+          "bpl": true
+        },
+        "also_needs": [
+          "a disability certificate for severe or multiple disability",
+          "name on the state BPL list"
+        ]
+      },
+      "documents_note": "Not listed on the FAQ page we checked. Beneficiaries are identified from the state BPL list."
+    },
+    {
+      "id": "pmuy",
+      "name": "Ujjwala LPG connection",
+      "full_name": "Pradhan Mantri Ujjwala Yojana",
+      "what_you_get": "A security-deposit-free LPG connection with no installation charges. The beneficiary pays nothing to the distributor for these.",
+      "who_qualifies": "An adult woman from a poor household, on submission of a deprivation declaration in the standard format. The household must not already have an LPG connection in the name of any family member listed in the family composition document.",
+      "notes": [
+        "A male family member cannot apply for a connection under PMUY.",
+        "Biometric Aadhaar authentication is mandatory and is done by the LPG distributor."
+      ],
+      "documents": [
+        "Application or KYC form with a recent photo and signature",
+        "Aadhaar of the applicant",
+        "Aadhaar of all adult family members named on the ration card",
+        "Proof of address (Aadhaar works if the address matches)",
+        "Bank account details with passbook or cancelled cheque",
+        "Latest ration card, or a self-signed printout from the state portal where family details are online",
+        "Deprivation declaration signed by the applicant"
+      ],
+      "how_to_apply": "Online at pmuy.gov.in or at the nearest CSC (Rs 20 charge at a CSC, free if you submit yourself), or offline at the nearest LPG distributorship of an oil marketing company.",
+      "source_url": "https://pmuy.gov.in/faq.html",
+      "source_title": "PMUY FAQ, pmuy.gov.in",
+      "match": {
+        "must": {
+          "gender": [
+            "woman"
+          ],
+          "age_min": 18,
+          "no_lpg": true
+        },
+        "also_needs": [
+          "a signed deprivation declaration",
+          "no LPG connection in any family member’s name"
+        ]
+      }
+    },
+    {
+      "id": "pmayg",
+      "name": "Rural housing (PMAY-G)",
+      "full_name": "Pradhan Mantri Awas Yojana Gramin",
+      "what_you_get": "Assistance to build a pucca house. The amount is not stated on the eligibility page we checked.",
+      "who_qualifies": "A rural household that passes the official eligibility questions: no pucca house, living in a kutcha house or houseless, house of two rooms or fewer, no motorised three or four wheeler, no mechanised farm equipment, no Kisan Credit Card with a limit of Rs 50,000 or more, no government employee, no registered non-agriculture enterprise, no member earning more than Rs 15,000 a month, no income tax or professional tax, irrigated land under 2.5 acres and unirrigated land under 5 acres. The homeless, destitute, manual scavengers, primitive tribal groups and legally released bonded labourers also qualify.",
+      "documents": [],
+      "how_to_apply": "Through the official eligibility and self-survey route on pmayg.nic.in, and the Gram Panchayat.",
+      "source_url": "https://pmayg.nic.in/netiayHome/questions.html",
+      "source_title": "PMAY-G eligibility questions, pmayg.nic.in",
+      "match": {
+        "must": {
+          "area": [
+            "rural"
+          ],
+          "no_pucca_house": true,
+          "income_max_annual": 250000
+        },
+        "also_needs": [
+          "the official PMAY-G eligibility questions",
+          "Gram Panchayat verification"
+        ]
+      },
+      "documents_note": "Not listed on the page we checked."
+    },
+    {
+      "id": "mudra",
+      "name": "Mudra loan (PMMY)",
+      "full_name": "Pradhan Mantri Mudra Yojana",
+      "what_you_get": "Collateral-free credit for a micro enterprise: Shishu up to Rs 50,000, Kishore above Rs 50,000 up to Rs 5 lakh, Tarun above Rs 5 lakh up to Rs 10 lakh, and Tarun Plus above Rs 10 lakh up to Rs 20 lakh for those who have taken and repaid a Tarun loan since 24 October 2024. Term loans and working capital both qualify.",
+      "who_qualifies": "Micro enterprises, for non-agricultural activity including activities allied to agriculture such as poultry, dairy and beekeeping.",
+      "documents": [],
+      "how_to_apply": "Through any member lending institution: public sector banks, private and foreign banks, regional rural banks, small finance banks, NBFCs, micro finance institutions and NBFC-MFIs.",
+      "source_url": "https://financialservices.gov.in/pradhan-mantri-mudra-yojana-pmmy",
+      "source_title": "Pradhan Mantri Mudra Yojana, Department of Financial Services",
+      "match": {
+        "must": {
+          "occupation": [
+            "shopkeeper",
+            "artisan",
+            "self_employed"
+          ]
+        },
+        "also_needs": [
+          "a micro enterprise, non-farm or allied to farming",
+          "a lender willing to sanction"
+        ]
+      },
+      "documents_note": "Not listed on the page we checked. Apply through a member lending institution."
+    },
+    {
+      "id": "vishwakarma",
+      "name": "PM Vishwakarma",
+      "full_name": "PM Vishwakarma",
+      "what_you_get": "Support for traditional artisans and craftspersons: recognition, basic training, a modern toolkit, collateral-free credit and a digital incentive, as the scheme's own counters report.",
+      "who_qualifies": "An artisan or craftsperson working with hands and tools in one of the 18 family-based traditional trades, in the unorganised sector and self-employed, aged 18 or above, working in the trade on the date of registration. One member per family only, where family means husband, wife and unmarried children.",
+      "not_eligible_if": [
+        "Has taken a similar central or state credit scheme loan for self-employment or business development in the past 5 years, such as PMEGP, PM SVANidhi or Mudra",
+        "A person in government service, and their family members"
+      ],
+      "trades": [
+        "Carpenter (Suthar)",
+        "Boat maker",
+        "Armourer",
+        "Blacksmith (Lohar)",
+        "Hammer and tool kit maker",
+        "Locksmith",
+        "Sculptor, stone carver, stone breaker",
+        "Goldsmith (Sunar)",
+        "Potter (Kumhaar)",
+        "Cobbler, shoesmith, footwear artisan",
+        "Mason (Raajmistri)",
+        "Basket, mat, broom maker, coir weaver",
+        "Doll and toy maker (traditional)",
+        "Barber (Naai)",
+        "Garland maker (Malakaar)",
+        "Washerman (Dhobi)",
+        "Tailor (Darzi)",
+        "Fishing net maker"
+      ],
+      "documents": [],
+      "how_to_apply": "Register under the scheme, then follow the training, toolkit and credit steps.",
+      "source_url": "https://pmvishwakarma.gov.in/",
+      "source_title": "PM Vishwakarma, official site",
+      "match": {
+        "must": {
+          "occupation": [
+            "artisan"
+          ],
+          "age_min": 18
+        },
+        "also_needs": [
+          "one of the 18 listed traditional trades",
+          "no PMEGP, PM SVANidhi or Mudra loan in the past 5 years",
+          "not a government servant, one member per family"
+        ]
+      },
+      "documents_note": "Not listed on the page we checked."
+    },
+    {
+      "id": "eshram",
+      "name": "e-Shram card",
+      "full_name": "e-Shram, National Database of Unorganised Workers",
+      "what_you_get": "Registration and an identity card for unorganised workers, on a national database that the government uses to deliver social security benefits. Registration is free and the card never expires.",
+      "who_qualifies": "An unorganised worker: a home-based, self-employed or wage worker in the unorganised sector who is not a member of ESIC or EPFO, aged 16 to 59.",
+      "documents": [
+        "Aadhaar number",
+        "Aadhaar-linked mobile number"
+      ],
+      "how_to_apply": "Register yourself at eshram.gov.in, or get help at the nearest Common Service Centre or State Seva Kendra. If your mobile is not linked to Aadhaar, register there with biometric authentication. Details can be updated on the portal or at a CSC.",
+      "source_url": "https://www.eshram.gov.in/faqs",
+      "source_title": "e-Shram FAQ, eshram.gov.in",
+      "match": {
+        "must": {
+          "age_min": 16,
+          "age_max": 59,
+          "occupation": [
+            "unorganised_worker",
+            "farm_labourer",
+            "artisan",
+            "shopkeeper"
+          ]
+        },
+        "also_needs": [
+          "not an ESIC or EPFO member",
+          "an Aadhaar linked mobile number"
+        ]
+      }
+    },
+    {
+      "id": "pmsc",
+      "name": "Post-Matric Scholarship for SC students",
+      "full_name": "Scheme of Post Matric Scholarships to students belonging to Scheduled Castes (PMS-SC)",
+      "what_you_get": "Financial assistance at the post-matriculation or post-secondary stage, to help SC students finish higher education.",
+      "who_qualifies": "Students belonging to Scheduled Castes, for studies in India only, selected by the state or UT the applicant belongs to, based on that state's domicile rules. Applies to current beneficiaries and fresh admissions.",
+      "documents": [],
+      "how_to_apply": "Through the state government or UT department that administers the scheme in your state.",
+      "source_url": "https://socialjustice.gov.in/schemes/25",
+      "source_title": "Post-Matric Scholarship for SC students, Department of Social Justice and Empowerment",
+      "match": {
+        "must": {
+          "occupation": [
+            "student"
+          ],
+          "sc_st": true
+        },
+        "also_needs": [
+          "a post-matriculation course",
+          "domicile of the state you apply in"
+        ]
+      },
+      "documents_note": "Not listed on the page we checked. The scheme guidelines PDF sits on the same page."
+    }
+  ]
+}

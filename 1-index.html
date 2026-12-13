@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yojana Saathi</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <h1>Yojana Saathi</h1>
+  <p class="sub">Find the government schemes you qualify for.</p>
+</header>
+
+<main>
+  <form id="qform">
+    <label>How old are you?
+      <input type="number" id="age" min="0" max="120" inputmode="numeric" placeholder="e.g. 42">
+    </label>
+
+    <label>Gender
+      <select id="gender">
+        <option value="">Not saying</option>
+        <option value="woman">Woman</option>
+        <option value="man">Man</option>
+        <option value="other">Other</option>
+      </select>
+    </label>
+
+    <label>Where do you live?
+      <select id="area">
+        <option value="">Not saying</option>
+        <option value="rural">Village or rural area</option>
+        <option value="urban">Town or city</option>
+      </select>
+    </label>
+
+    <label>What work do you do?
+      <select id="occupation">
+        <option value="">Not saying</option>
+        <option value="farmer">Farming, own land</option>
+        <option value="farm_labourer">Farm labour</option>
+        <option value="artisan">Craft or trade with my hands</option>
+        <option value="shopkeeper">Shop or small business</option>
+        <option value="unorganised_worker">Daily wage or other work</option>
+        <option value="student">Studying</option>
+        <option value="homemaker">Looking after the home</option>
+        <option value="salaried">Salaried job</option>
+        <option value="other">Something else</option>
+      </select>
+    </label>
+
+    <label>Yearly family income
+      <select id="income">
+        <option value="">Not saying</option>
+        <option value="under_1l">Under Rs 1 lakh</option>
+        <option value="1_2.5l">Rs 1 to 2.5 lakh</option>
+        <option value="2.5_5l">Rs 2.5 to 5 lakh</option>
+        <option value="above_5l">Above Rs 5 lakh</option>
+      </select>
+    </label>
+
+    <fieldset>
+      <legend>Tick what is true for your family</legend>
+      <label class="tick"><input type="checkbox" data-flag="bpl"> BPL or ration card</label>
+      <label class="tick"><input type="checkbox" data-flag="sc_st"> SC or ST</label>
+      <label class="tick"><input type="checkbox" data-flag="disability"> Someone has a severe disability</label>
+      <label class="tick"><input type="checkbox" data-flag="widow"> Someone is widowed</label>
+      <label class="tick"><input type="checkbox" data-flag="no_pucca_house"> No pucca house</label>
+      <label class="tick"><input type="checkbox" data-flag="no_lpg"> No LPG connection</label>
+      <label class="tick"><input type="checkbox" data-flag="income_tax"> Anyone pays income tax</label>
+      <label class="tick"><input type="checkbox" data-flag="studying"> Someone is studying</label>
+    </fieldset>
+
+    <button type="submit">Show my schemes</button>
+  </form>
+
+  <section id="results" hidden>
+    <h2 id="count"></h2>
+    <div id="cards"></div>
+    <button type="button" id="print">Print this list</button>
+  </section>
+</main>
+
+<footer>
+  <p>Guidance only. Confirm at the official portal or the government office before you apply.</p>
+  <p class="fine" id="stamp"></p>
+</footer>
+
+<script src="matcher.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
